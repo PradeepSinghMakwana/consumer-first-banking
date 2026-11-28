@@ -1,26 +1,14 @@
 ---
 layout: page
-title: Why banking must serve consumers
+title: Why banking should serve people
 permalink: /
 ---
 
-### Introduction: What is banking actually supposed to achieve?
+Banking should make people's financial lives easier. It should protect their money, help them plan for the future and make everyday payments straightforward.
 
-Banking is one of the most important services in modern society. People deposit their earnings, save for their future, make payments, receive salaries, pay bills and depend on banks to safeguard their money.
+Yet customers can encounter confusing charges, restrictive procedures, complicated credit products and security controls that are difficult to understand. This project asks a simple question: **can banks build sustainable businesses by putting customer interests first?**
 
-At its simplest, banking should make people's financial lives easier.
-
-Yet, somewhere along the way, financial products have become increasingly complicated. Customers encounter numerous charges, transaction restrictions, credit obligations, penalties, confusing terms and security procedures. A simple financial transaction can involve multiple institutions, intermediaries, networks and commercial agreements.
-
-This raises an important question:
-
-**Are financial institutions becoming better at serving customers, or are customers increasingly expected to adapt themselves to the business models of financial institutions?**
-
-Banking should be profitable. Banks need sustainable revenues to operate, invest in technology, maintain security and provide services. But profitability should come from providing genuine value, not from customer confusion, unnecessary borrowing, excessive charges or avoidable financial mistakes.
-
-We believe another approach is possible.
-
-Banking can be commercially successful while putting customers' financial interests at the centre of its operations.
+Our answer is that they can—and that consumer trust should be a source of long-term value.
 
 ### 1. Financial independence should be respected, not discouraged
 
@@ -297,12 +285,10 @@ It is a proposal for better banking.
 
 ---
 
-**Join the discussion**
+### Join the discussion
 
 We welcome consumers, banking professionals, regulators, researchers, entrepreneurs and financial technology innovators.
 
 Share documented experiences, suggest policy improvements, challenge our assumptions and help develop practical alternatives.
-
-*Banking for People — Fair banking. Financial independence. Transparent profit.*
 
 *This publication is an independent policy proposal, not legal or financial advice, and does not represent the views of RBI, any bank or any regulator.*
