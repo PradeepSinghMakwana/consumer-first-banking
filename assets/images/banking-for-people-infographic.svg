@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
 <title id="title">Banking for People: a consumer-first banking vision</title>
-<desc id="desc">An infographic explaining the problems consumers face, what fair banking should provide, and the principles of a sustainable consumer-first bank.</desc>
+<desc id="desc">An overview of common consumer banking problems, customer expectations, responsible credit use and the outcomes of a sustainable consumer-first banking model.</desc>
 <defs>
   <linearGradient id="navy" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#092b4c"/><stop offset="1" stop-color="#14527a"/></linearGradient>
   <linearGradient id="green" x1="0" x2="1"><stop stop-color="#087b50"/><stop offset="1" stop-color="#24a36a"/></linearGradient>
@@ -26,7 +26,7 @@
 <circle cx="88" cy="405" r="24" fill="#fde8ec"/><text x="88" y="413" text-anchor="middle" font-size="24" fill="#b8324b">↗</text>
 <text x="130" y="400" class="item">Debt-driven incentives</text><text x="130" y="427" class="body muted">Some models reward balances and penalties.</text>
 <circle cx="88" cy="495" r="24" fill="#fde8ec"/><text x="88" y="503" text-anchor="middle" font-size="23" fill="#b8324b">▣</text>
-<text x="130" y="490" class="item">Emergency cash penalties</text><text x="130" y="517" class="body muted">Small withdrawals can trigger large minimum fees.</text>
+<text x="130" y="490" class="item">Inactive-card friction</text><text x="130" y="517" class="body muted">Closure rules can surprise customers.</text>
 <circle cx="88" cy="585" r="24" fill="#fde8ec"/><text x="88" y="593" text-anchor="middle" font-size="23" fill="#b8324b">⌑</text>
 <text x="130" y="580" class="item">Unclear security controls</text><text x="130" y="607" class="body muted">A blocked card should not mean a blocked account.</text>
 <circle cx="88" cy="675" r="24" fill="#fde8ec"/><text x="88" y="683" text-anchor="middle" font-size="23" fill="#b8324b">!</text>
@@ -69,14 +69,14 @@
 
 <!-- bottom strip -->
 <rect x="35" y="755" width="1530" height="195" rx="22" fill="url(#navy)"/>
-<text x="800" y="802" text-anchor="middle" class="white" font-size="28" font-weight="700">THE CONSUMER-FIRST CHARTER</text>
+<text x="800" y="802" text-anchor="middle" class="white" font-size="28" font-weight="700">THE OUTCOME: TRUST THAT LASTS</text>
 <g text-anchor="middle" class="white">
-<text x="165" y="856" class="white" font-size="19" font-weight="700">YOUR MONEY</text><text x="165" y="882" class="white small">Your choice</text>
-<text x="415" y="856" class="white" font-size="19" font-weight="700">NO PRESSURE</text><text x="415" y="882" class="white small">Credit stays optional</text>
-<text x="665" y="856" class="white" font-size="19" font-weight="700">TRANSPARENCY</text><text x="665" y="882" class="white small">Know costs upfront</text>
-<text x="915" y="856" class="white" font-size="19" font-weight="700">SECURITY</text><text x="915" y="882" class="white small">Strong and proportionate</text>
-<text x="1165" y="856" class="white" font-size="19" font-weight="700">ACCOUNTABILITY</text><text x="1165" y="882" class="white small">Resolve complaints fairly</text>
-<text x="1415" y="856" class="white" font-size="19" font-weight="700">SUSTAINABILITY</text><text x="1415" y="882" class="white small">Profit through real value</text>
+<text x="165" y="856" class="white" font-size="19" font-weight="700">CUSTOMER TRUST</text><text x="165" y="882" class="white small">Earned through service</text>
+<text x="415" y="856" class="white" font-size="19" font-weight="700">FINANCIAL CHOICE</text><text x="415" y="882" class="white small">Save, spend or borrow</text>
+<text x="665" y="856" class="white" font-size="19" font-weight="700">ACCESS</text><text x="665" y="882" class="white small">Useful everyday services</text>
+<text x="915" y="856" class="white" font-size="19" font-weight="700">RESPONSIBILITY</text><text x="915" y="882" class="white small">Credit with clear purpose</text>
+<text x="1165" y="856" class="white" font-size="19" font-weight="700">FAIR OUTCOMES</text><text x="1165" y="882" class="white small">Respect for every customer</text>
+<text x="1415" y="856" class="white" font-size="19" font-weight="700">SUSTAINABLE VALUE</text><text x="1415" y="882" class="white small">Profit through real value</text>
 </g>
 <path d="M285 830v75M535 830v75M785 830v75M1035 830v75M1285 830v75" stroke="#7898b2" stroke-width="1"/>
 <text x="800" y="925" text-anchor="middle" fill="#cce9dc" font-size="18">A financial system where doing right by customers is good business.</text>
