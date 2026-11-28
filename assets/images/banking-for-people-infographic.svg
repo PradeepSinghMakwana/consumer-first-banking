@@ -26,7 +26,7 @@
 <circle cx="88" cy="405" r="24" fill="#fde8ec"/><text x="88" y="413" text-anchor="middle" font-size="24" fill="#b8324b">↗</text>
 <text x="130" y="400" class="item">Debt-driven incentives</text><text x="130" y="427" class="body muted">Some models reward balances and penalties.</text>
 <circle cx="88" cy="495" r="24" fill="#fde8ec"/><text x="88" y="503" text-anchor="middle" font-size="23" fill="#b8324b">▣</text>
-<text x="130" y="490" class="item">Inactive-card friction</text><text x="130" y="517" class="body muted">Closure rules can surprise customers.</text>
+<text x="130" y="490" class="item">Emergency cash penalties</text><text x="130" y="517" class="body muted">Small withdrawals can trigger large minimum fees.</text>
 <circle cx="88" cy="585" r="24" fill="#fde8ec"/><text x="88" y="593" text-anchor="middle" font-size="23" fill="#b8324b">⌑</text>
 <text x="130" y="580" class="item">Unclear security controls</text><text x="130" y="607" class="body muted">A blocked card should not mean a blocked account.</text>
 <circle cx="88" cy="675" r="24" fill="#fde8ec"/><text x="88" y="683" text-anchor="middle" font-size="23" fill="#b8324b">!</text>
