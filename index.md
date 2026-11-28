@@ -46,22 +46,30 @@ Banks can earn revenue through merchant interchange, interest on outstanding bal
 
 These revenue streams are not automatically improper. However, they deserve scrutiny when the commercial model depends excessively on customers carrying debt or paying avoidable charges.
 
-Consider cash withdrawals using credit cards.
+Consider a customer who needs a small amount of cash urgently—for medicine, transport or another immediate necessity—and uses a credit card at the nearest available ATM.
 
-A customer may withdraw cash using a credit card at an ATM operated by another bank. The transaction can attract a cash-advance fee, immediate interest and potentially applicable ATM or network charges.
+A particularly troubling pricing structure is one in which the issuer's tariff applies a large minimum cash-advance fee at another bank's ATM, while the same additional fee does not apply at the issuer's own ATM. The customer may have no practical choice about which ATM is nearby. A fixed minimum charge can also make a small withdrawal disproportionately expensive: a ₹500 fee on a ₹100 withdrawal, for example, is five times the cash received, before any applicable GST or interest. This is an illustrative example, not a claim that every card or tariff uses these amounts.
 
-Why should accessing borrowed money through an ATM be so expensive?
+Customers need a clear breakdown of charges that are often confused:
 
-Banks may reasonably price the additional risks and costs associated with cash advances. But customers should receive clear advance disclosures and should be able to understand exactly what they are paying.
+- **Issuer cash-advance fee:** charged by the credit-card issuer under the card's tariff; a minimum amount may apply.
+- **ATM-operator or network charge:** a separate charge, if applicable, arising from use of the ATM or network.
+- **GST:** tax applied to taxable fees.
+- **Interest:** cash advances commonly begin accruing interest from the transaction date, subject to the card agreement.
+
+These are distinct items. A bank should identify who imposes each charge, why it applies and when it is collected. A disclosed fee is not automatically proportionate or fair.
+
+Banks may reasonably price genuine processing costs and cash-advance risks. But customers should not face a punitive price merely because the nearest usable ATM belongs to another institution. Emergency access to a modest amount of cash should not become a penalty trap.
 
 We propose:
 
-- Transparent cash-advance pricing.
-- Clear disclosure of interest commencement.
-- Proportionate and understandable fees.
-- No hidden or unexpected charges.
-- Better comparison of total transaction costs.
+- Transparent, itemised cash-advance pricing before confirmation.
+- Clear disclosure of when interest begins.
+- A reasonable ceiling on minimum cash-advance fees, especially for small withdrawals.
+- Proportionate pricing that reflects genuine costs rather than arbitrary ATM ownership distinctions.
+- Clear separation of issuer fees, ATM/network charges, taxes and interest.
 - Periodic regulatory review of excessive or disproportionate charges.
+- Consideration of a limited, low-cost emergency cash-access allowance.
 
 A disclosed charge is not automatically fair merely because it appears in a lengthy agreement.
 
