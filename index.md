@@ -1,8 +1,9 @@
 ---
 layout: page
-title: Why banking should serve people
 permalink: /
 ---
+
+![Banking for People — consumer-first banking explained at a glance](/consumer-first-banking/assets/images/banking-for-people-infographic.svg)
 
 Banking should make people's financial lives easier. It should protect their money, help them plan for the future and make everyday payments straightforward.
 
