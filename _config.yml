@@ -1,4 +1,8 @@
-title: Consumer-First Banking
-description: Fair banking. Financial independence. Transparent profit.
+title: Banking for People
+description: A consumer-first banking initiative for fair fees, responsible credit and financial dignity.
 theme: minima
 markdown: kramdown
+
+# Minima theme settings
+minima:
+  skin: classic
