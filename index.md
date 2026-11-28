@@ -73,6 +73,9 @@ We propose:
 
 A disclosed charge is not automatically fair merely because it appears in a lengthy agreement.
 
+
+![Emergency cash access: why disproportionate minimum fees need scrutiny](/consumer-first-banking/assets/images/emergency-cash-access-infographic.svg)
+
 ### 3. Why should customers suffer because financial systems can be abused?
 
 Payment restrictions are sometimes introduced to prevent fraud, money laundering, artificial transactions and merchant collusion.
