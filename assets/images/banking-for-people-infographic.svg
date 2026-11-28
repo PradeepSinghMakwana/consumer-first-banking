@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+<title id="title">Banking for People: a consumer-first banking vision</title>
+<desc id="desc">An infographic explaining the problems consumers face, what fair banking should provide, and the principles of a sustainable consumer-first bank.</desc>
+<defs>
+  <linearGradient id="navy" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#092b4c"/><stop offset="1" stop-color="#14527a"/></linearGradient>
+  <linearGradient id="green" x1="0" x2="1"><stop stop-color="#087b50"/><stop offset="1" stop-color="#24a36a"/></linearGradient>
+  <style>
+    text{font-family:Arial,Helvetica,sans-serif;fill:#14283d}
+    .white{fill:#fff}.muted{fill:#536779}.head{font-size:31px;font-weight:700}.sub{font-size:19px}.item{font-size:22px;font-weight:700}.body{font-size:17px}.small{font-size:15px}.num{font-size:24px;font-weight:700;fill:#fff}
+  </style>
+</defs>
+<rect width="1600" height="1000" fill="#f3f7fa"/>
+<rect width="1600" height="165" fill="url(#navy)"/>
+<text x="800" y="72" text-anchor="middle" class="white" font-size="57" font-weight="800" letter-spacing="2">BANKING FOR PEOPLE</text>
+<text x="800" y="117" text-anchor="middle" class="white" font-size="25">FAIR • TRANSPARENT • RESPONSIBLE • CUSTOMER-FIRST</text>
+<text x="800" y="148" text-anchor="middle" fill="#cce9dc" font-size="17">Better banking. Stronger trust. Financial freedom.</text>
+
+<!-- left panel -->
+<rect x="35" y="195" width="480" height="530" rx="22" fill="#fff" stroke="#e3eaf0" stroke-width="2"/>
+<rect x="35" y="195" width="480" height="66" rx="22" fill="#b8324b"/>
+<path d="M35 238h480v23H35z" fill="#b8324b"/>
+<text x="275" y="239" text-anchor="middle" class="white head">THE PROBLEMS TODAY</text>
+<g>
+<circle cx="88" cy="315" r="24" fill="#fde8ec"/><text x="88" y="323" text-anchor="middle" font-size="25" fill="#b8324b">₹</text>
+<text x="130" y="310" class="item">Confusing fees</text><text x="130" y="337" class="body muted">Charges and interest can be hard to compare.</text>
+<circle cx="88" cy="405" r="24" fill="#fde8ec"/><text x="88" y="413" text-anchor="middle" font-size="24" fill="#b8324b">↗</text>
+<text x="130" y="400" class="item">Debt-driven incentives</text><text x="130" y="427" class="body muted">Some models reward balances and penalties.</text>
+<circle cx="88" cy="495" r="24" fill="#fde8ec"/><text x="88" y="503" text-anchor="middle" font-size="23" fill="#b8324b">▣</text>
+<text x="130" y="490" class="item">Inactive-card friction</text><text x="130" y="517" class="body muted">Closure rules can surprise customers.</text>
+<circle cx="88" cy="585" r="24" fill="#fde8ec"/><text x="88" y="593" text-anchor="middle" font-size="23" fill="#b8324b">⌑</text>
+<text x="130" y="580" class="item">Unclear security controls</text><text x="130" y="607" class="body muted">A blocked card should not mean a blocked account.</text>
+<circle cx="88" cy="675" r="24" fill="#fde8ec"/><text x="88" y="683" text-anchor="middle" font-size="23" fill="#b8324b">!</text>
+<text x="130" y="670" class="item">One-size-fits-all restrictions</text><text x="130" y="697" class="body muted">Fraud controls should be risk-based and fair.</text>
+</g>
+
+<!-- center -->
+<rect x="545" y="195" width="510" height="530" rx="22" fill="#fff" stroke="#e3eaf0" stroke-width="2"/>
+<text x="800" y="244" text-anchor="middle" class="head">WHAT CUSTOMERS DESERVE</text>
+<circle cx="800" cy="432" r="126" fill="#e8f4ee" stroke="#b9dfcb" stroke-width="3"/>
+<path d="M705 405l95-66 95 66v104H705z" fill="url(#navy)"/>
+<path d="M688 407l112-79 112 79" fill="none" stroke="#0b3152" stroke-width="15" stroke-linejoin="round"/>
+<rect x="729" y="421" width="26" height="88" fill="#fff"/><rect x="787" y="421" width="26" height="88" fill="#fff"/><rect x="845" y="421" width="26" height="88" fill="#fff"/>
+<rect x="770" y="454" width="60" height="55" rx="25" fill="#9ed6bc"/>
+<text x="800" y="390" text-anchor="middle" class="white" font-size="22" font-weight="700">PEOPLE</text>
+<text x="800" y="536" text-anchor="middle" font-size="18" font-weight="700" fill="#0b3152">A BANK THAT WORKS FOR YOU</text>
+<g font-size="18" font-weight="700" text-anchor="middle">
+<rect x="580" y="570" width="205" height="52" rx="12" fill="#e6f4ec"/><text x="682" y="603" fill="#087b50">Clear pricing</text>
+<rect x="815" y="570" width="205" height="52" rx="12" fill="#e6f4ec"/><text x="917" y="603" fill="#087b50">Fair treatment</text>
+<rect x="580" y="637" width="205" height="52" rx="12" fill="#e6f4ec"/><text x="682" y="670" fill="#087b50">Proportionate security</text>
+<rect x="815" y="637" width="205" height="52" rx="12" fill="#e6f4ec"/><text x="917" y="670" fill="#087b50">Choice and control</text>
+</g>
+
+<!-- right panel -->
+<rect x="1085" y="195" width="480" height="530" rx="22" fill="#fff" stroke="#e3eaf0" stroke-width="2"/>
+<rect x="1085" y="195" width="480" height="66" rx="22" fill="#d68a13"/>
+<path d="M1085 238h480v23h-480z" fill="#d68a13"/>
+<text x="1325" y="239" text-anchor="middle" class="white head">CREDIT: USE WITH PURPOSE</text>
+<text x="1120" y="302" font-size="19" font-weight="700" fill="#087b50">CAN BE USEFUL FOR</text>
+<text x="1120" y="340" class="body">✓ Emergencies and medical needs</text>
+<text x="1120" y="378" class="body">✓ Education and skill development</text>
+<text x="1120" y="416" class="body">✓ Productive business investment</text>
+<text x="1120" y="454" class="body">✓ Temporary cash-flow needs</text>
+<path d="M1115 482h420" stroke="#e5ebef" stroke-width="2"/>
+<text x="1120" y="520" font-size="19" font-weight="700" fill="#b8324b">THINK TWICE ABOUT</text>
+<text x="1120" y="558" class="body">× Lifestyle beyond your means</text>
+<text x="1120" y="596" class="body">× Avoidable consumption debt</text>
+<text x="1120" y="634" class="body">× Cash advances without checking cost</text>
+<text x="1120" y="672" class="body">× Borrowing for what you can pay for</text>
+
+<!-- bottom strip -->
+<rect x="35" y="755" width="1530" height="195" rx="22" fill="url(#navy)"/>
+<text x="800" y="802" text-anchor="middle" class="white" font-size="28" font-weight="700">THE CONSUMER-FIRST CHARTER</text>
+<g text-anchor="middle" class="white">
+<text x="165" y="856" class="white" font-size="19" font-weight="700">YOUR MONEY</text><text x="165" y="882" class="white small">Your choice</text>
+<text x="415" y="856" class="white" font-size="19" font-weight="700">NO PRESSURE</text><text x="415" y="882" class="white small">Credit stays optional</text>
+<text x="665" y="856" class="white" font-size="19" font-weight="700">TRANSPARENCY</text><text x="665" y="882" class="white small">Know costs upfront</text>
+<text x="915" y="856" class="white" font-size="19" font-weight="700">SECURITY</text><text x="915" y="882" class="white small">Strong and proportionate</text>
+<text x="1165" y="856" class="white" font-size="19" font-weight="700">ACCOUNTABILITY</text><text x="1165" y="882" class="white small">Resolve complaints fairly</text>
+<text x="1415" y="856" class="white" font-size="19" font-weight="700">SUSTAINABILITY</text><text x="1415" y="882" class="white small">Profit through real value</text>
+</g>
+<path d="M285 830v75M535 830v75M785 830v75M1035 830v75M1285 830v75" stroke="#7898b2" stroke-width="1"/>
+<text x="800" y="925" text-anchor="middle" fill="#cce9dc" font-size="18">A financial system where doing right by customers is good business.</text>
+</svg>
