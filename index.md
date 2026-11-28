@@ -1,8 +1,8 @@
-# Banking for People
-
-## Why banking must serve consumers, not turn financial complexity into a business model
-
-**A proposal for fair, transparent, financially responsible and consumer-first banking**
+---
+layout: page
+title: Why banking must serve consumers
+permalink: /
+---
 
 ### Introduction: What is banking actually supposed to achieve?
 
